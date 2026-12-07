@@ -59,7 +59,9 @@ public class MqttService implements MqttCallbackExtended {
         MqttConnectOptions opciones = new MqttConnectOptions();
         opciones.setUserName(username);
         opciones.setPassword(password.toCharArray());
-        opciones.setSocketFactory(fabricaDeSockets());
+        if (brokerUrl.startsWith("ssl://")) {
+            opciones.setSocketFactory(fabricaDeSockets());
+        }
         opciones.setAutomaticReconnect(true);
         opciones.setKeepAliveInterval(60);
         opciones.setConnectionTimeout(30);
