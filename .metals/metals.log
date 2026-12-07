@@ -1,0 +1,74 @@
+2026.12.07 13:46:53 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\Digital\Downloads\receiver-iot\receiver-iot' for client Visual Studio Code 1.149.0.
+2026.12.07 13:46:53 INFO  Memory monitor started
+2026.12.07 13:46:55 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.07 13:46:55 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Location.java. Using fallback presentation compiler.
+2026.12.07 13:46:56 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Location.java. Using fallback presentation compiler.
+2026.12.07 13:47:02 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:03 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java
+2026.12.07 13:47:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:08 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:08 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:08 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:08 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:09 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:09 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:09 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java
+2026.12.07 13:47:09 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Device.java. Using fallback presentation compiler.
+2026.12.07 13:47:20 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:21 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:21 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:21 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:21 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:22 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java
+2026.12.07 13:47:22 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:25 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:25 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:25 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:25 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:25 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:26 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:27 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java
+2026.12.07 13:47:27 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\Measurement.java. Using fallback presentation compiler.
+2026.12.07 13:47:39 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:39 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:39 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:39 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:40 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:40 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java
+2026.12.07 13:47:40 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:44 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:44 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:44 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:44 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:44 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:45 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:46 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java
+2026.12.07 13:47:46 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntityId.java. Using fallback presentation compiler.
+2026.12.07 13:47:57 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:47:58 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:47:58 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:47:58 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:47:58 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+dic 07, 2026 1:47:58 P. M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 92
+2026.12.07 13:47:58 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java
+2026.12.07 13:47:58 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:04 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:04 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:04 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:05 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java
+2026.12.07 13:48:05 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:05 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:05 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java
+2026.12.07 13:48:05 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:05 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java
+2026.12.07 13:48:05 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
+2026.12.07 13:48:06 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\entities\DataEntity.java. Using fallback presentation compiler.
