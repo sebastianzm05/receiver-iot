@@ -208,3 +208,20 @@ ADVERTENCIA: Unmatched cancel notification for request id 303
 2026.12.07 13:54:20 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\services\DataService.java. Using fallback presentation compiler.
 2026.12.07 13:54:20 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\services\DataService.java
 2026.12.07 13:54:20 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\services\DataService.java. Using fallback presentation compiler.
+2026.12.07 13:55:52 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\services\DataService.java. Using fallback presentation compiler.
+2026.12.07 13:56:03 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:04 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:04 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:04 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:04 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java
+2026.12.07 13:56:04 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:09 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:09 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:09 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:09 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:10 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:10 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:10 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java
+2026.12.07 13:56:10 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
+2026.12.07 13:56:24 WARN  no build target for: C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java
+2026.12.07 13:56:24 INFO  no build target found for C:\Users\Digital\Downloads\receiver-iot\receiver-iot\src\main\java\com\denkitronik\receiveriot\config\TimescaleConfig.java. Using fallback presentation compiler.
